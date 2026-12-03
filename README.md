@@ -4,16 +4,6 @@ A swipe-based discovery feature built as a standalone app: React (Vite) client +
 Node/Express API. Mutual-like matching is the core promise: **you never learn who
 liked you unless they also liked you**.
 
-## Run
-
-```bash
-# terminal 1: API on :4000 (needs Node >= 18)
-cd server && npm install && npm start
-
-# terminal 2: client on :5173
-cd client && npm install && npm run dev
-```
-
 Open http://localhost:5173 (best in a phone-sized viewport). Swipe by dragging,
 the ✕ / ♥ buttons, or ← / → keys. `cd server && npm run seed` resets the data.
 `cd server && npm test` runs the backend tests (no extra dependencies).
